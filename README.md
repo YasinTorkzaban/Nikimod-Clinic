@@ -16,7 +16,7 @@ A small full-stack website for a beauty clinic, with online appointment booking.
 ![viewfinal](https://github.com/user-attachments/assets/ca1d9997-2b79-403f-ab57-0bd4fcb24da5)
 ![viewfinal](https://github.com/user-attachments/assets/83bff517-3946-4595-a61c-4d4b1d58dae2)
 ![viewfinal](https://github.com/user-attachments/assets/4b3bad68-6379-4d9c-bcfb-4b5845c00855)
-![viewfinal](https://github.com/user-attachments/assets/da24d330-95ef-45e4-9f96-42c3718034b4)
+![viewfinal](https://github.com/user-attachments/assets/da24d330-95ef-45e4-9f96-42c3718034b4git)
 
 ## Tech stack
 
