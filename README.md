@@ -114,4 +114,4 @@ Run `npx prisma db push` and `npm run seed` once against the database you are us
 
 ## Author
 
-Your name here.
+Yasin Torkzaban
